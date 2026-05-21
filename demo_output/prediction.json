@@ -1,0 +1,8 @@
+{
+  "actual": "circle",
+  "predicted": "circle",
+  "confidence": 0.9999650716781616,
+  "test_accuracy": 1.0,
+  "checkpoint": "demo_output\\tiny_cnn_demo.npz",
+  "preview_image": "demo_output\\sample_images.png"
+}
